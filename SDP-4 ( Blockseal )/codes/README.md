@@ -1,4 +1,4 @@
-### Execution Steps
+# Execution Steps
 
 1. Complete all necessary installations and environment setup.
 2. Save the code and contracts in files with their respective names.
